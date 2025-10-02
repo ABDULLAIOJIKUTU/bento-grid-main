@@ -1,0 +1,219 @@
+@import "./desktop.css";
+
+@font-face {
+  font-family: DMSans;
+  src: url(./bento-grid-main/assets/fonts/DMSans-VariableFont_opsz\wght.ttf);
+}
+@font-face {
+  font-family: DMSansItalic;
+  src: url(./bento-grid-main/assets/fonts/DMSans-Italic-VariableFont_opsz\wght.ttf);
+}
+
+:root {
+  --primary-color: hsl(254, 88%, 90%);
+  --primary-bg-color: hsl(256, 67%, 59%);
+
+  --secondary-color: hsl(31, 66%, 93%);
+  --secondary-bg-color: hsl(39, 100%, 71%);
+
+  --primary-text-color: hsl(0, 0%, 100%);
+  --secondary-text-color: hsl(0, 0%, 7%);
+
+  --fontSize: 18px;
+  --default-font: 16px;
+  --font-400: 400;
+  --font-500: 500;
+
+  --rounded: 1rem;
+  --image-width: 3rem;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-family: DMSans;
+}
+body {
+  background-color: rgb(244, 243, 246);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+}
+/* Mobile First-approach */
+.grid-container {
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr);
+  grid-template-rows: repeat(8, auto);
+  gap: calc(var(--image-width) / 2);
+}
+
+.items {
+  border-radius: var(--rounded);
+  line-height: 1;
+  width: 250px;
+  transition: all 0.1s ease;
+  padding: 0.8rem;
+}
+
+.five-star {
+  background: var(--primary-bg-color);
+  color: var(--primary-text-color);
+  padding: 2rem;
+  text-align: center;
+  font-size: 2.2rem;
+
+  p {
+    padding: 1rem;
+  }
+
+  img {
+    width: calc(var(--image-width) * 3.2);
+    margin: 1.2rem 0 0 0;
+  }
+  .span1 {
+    color: var(--secondary-bg-color);
+  }
+
+  .span {
+    font-family: DMSansItalic;
+    font-style: italic;
+  }
+
+  .p {
+    font-size: 10px;
+    font-weight: var(--font-400);
+    padding: 5px 12px;
+  }
+}
+
+.social-media {
+  background: var(--primary-text-color);
+  /* font-size: 14px; */
+  font-weight: 500;
+  padding: 1rem;
+  p {
+    margin-top: 7px;
+    font-size: var(--default-font);
+    padding-right: 8px;
+  }
+  img {
+    width: calc(var(--image-width) * 6.3);
+  }
+}
+
+.calendar {
+  background: var(--secondary-bg-color);
+  font-size: var(--default-font);
+  font-weight: var(--font-500);
+  overflow-y: hidden;
+  p {
+    margin: 3px 0 12px 0;
+    line-height: 1;
+  }
+  img {
+    margin-bottom: -30px;
+    width: calc(var(--image-width) * 5);
+  }
+}
+
+.stats-post {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  background: var(--primary-color);
+  line-height: 1.1;
+
+  h4,
+  p {
+    margin-bottom: 15px;
+  }
+
+  h4 {
+    margin-top: 20px;
+    font-weight: var(--font-500);
+    font-size: var(--default-font);
+  }
+  p {
+    padding: 0 12px;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    font-weight: var(--font-400);
+  }
+
+  img {
+    width: calc(var(--image-width) * 5.9);
+  }
+}
+.growth-stat {
+  background: var(--primary-bg-color);
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  color: var(--primary-text-color);
+  padding: 1.6rem;
+
+  img {
+    width: calc(var(--image-width) * 4.5);
+    margin-bottom: 2.5rem;
+  }
+  p {
+    text-align: center;
+    font-size: var(--fontSize);
+    padding: 0 10px;
+    font-weight: var(--font-500);
+  }
+}
+
+.audience {
+  background: var(--primary-text-color);
+  padding: 1rem;
+
+  p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+  .p {
+    font-size: 2.2rem;
+    font-weight: var(--font-500);
+    margin-bottom: 8px;
+  }
+
+  img {
+    width: calc(var(--image-width) * 3);
+  }
+}
+
+.create-post {
+  padding: 1.5rem;
+  background: var(--secondary-color);
+  font-size: 1.5rem;
+  font-weight: var(--font-400);
+
+  span {
+    font-family: DMSansItalic;
+    color: var(--primary-bg-color);
+    font-style: italic;
+  }
+  img {
+    width: calc(var(--image-width) * 3.5);
+    margin-top: 1rem;
+  }
+}
+
+.ai-content {
+  padding: 1rem 1.5rem;
+  background: var(--secondary-bg-color);
+  font-size: var(--fontSize);
+  img {
+    width: calc(var(--image-width) * 4);
+    margin-top: 1.5rem;
+  }
+}
